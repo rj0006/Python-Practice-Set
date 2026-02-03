@@ -1,0 +1,6 @@
+# Ignore local secret files
+/SecretFolder/secrets.py
+myenv/*
+
+# Bytecode
+__pycache__/
